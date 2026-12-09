@@ -3,7 +3,7 @@
      The text can be changed in TEXT1 / TEXT2 (on phones TEXT2 goes to the second line). */
   var URL = '/reparatur-service-koeln-und-umgebung';
   var TEXT1 = 'Verkauf & Reparatur aus einer Hand';
-  var TEXT2 = '\u2013> jetzt Termin anfragen';
+  var TEXT2 = '\u2013> Jetzt Termin anfragen';
 
   if (window.__gwBar) return;
   window.__gwBar = true;
