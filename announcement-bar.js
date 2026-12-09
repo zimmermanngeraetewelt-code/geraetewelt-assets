@@ -4,7 +4,7 @@
   var URL = '/reparatur-service-koeln-und-umgebung';
   var KEY = 'Verkauf & Reparatur';
   var LINE1 = 'Verkauf & Reparatur aus einer Hand';
-  var LINE2 = 'Jetzt Termin anfragen ›';
+  var LINE2 = 'jetzt Termin anfragen';
 
   if (window.__gwBar) return;
   window.__gwBar = true;
@@ -12,11 +12,10 @@
 
   var st = d.createElement('style');
   st.textContent =
-    '.gw-bar-link{color:inherit!important;text-decoration:none!important;display:inline-flex;flex-wrap:wrap;justify-content:center;column-gap:.4em;row-gap:2px}'
-    + '.gw-bar-link span{white-space:nowrap}'
-    + '.gw-bar-link .gw-cta{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}'
-    + '@media (min-width:768px){.gw-bar-link .gw-l1::after{content:" –"}}'
-    + '.gw-bar-click{cursor:pointer}';
+    '.gw-bar-link,.gw-bar-link:link,.gw-bar-link:visited,.gw-bar-link:hover,.gw-bar-link:active,.gw-bar-link:focus{color:#fff!important;text-decoration:none!important;background:none!important;opacity:1!important;outline:none;-webkit-tap-highlight-color:transparent;display:inline-flex;flex-wrap:wrap;justify-content:center;column-gap:.3em;row-gap:2px}'
+    + '.gw-bar-link span{white-space:nowrap;color:#fff!important;text-decoration:none!important}'
+    + '.gw-bar-link .gw-l1::after{content:" \u2013"}'
+    + '.gw-bar-click{cursor:pointer;-webkit-tap-highlight-color:transparent}';
   d.head.appendChild(st);
 
   function findEl() {
@@ -40,7 +39,7 @@
     a.href = URL;
     a.className = 'gw-bar-link';
     var s1 = d.createElement('span'); s1.className = 'gw-l1'; s1.textContent = LINE1;
-    var s2 = d.createElement('span'); s2.className = 'gw-cta'; s2.textContent = LINE2;
+    var s2 = d.createElement('span'); s2.className = 'gw-l2'; s2.textContent = LINE2;
     a.appendChild(s1); a.appendChild(s2);
     el.textContent = '';
     el.appendChild(a);
